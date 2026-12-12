@@ -31,6 +31,7 @@ describe("Auth Middleware", () => {
   });
 
   it("attaches decoded user payload for valid tokens", () => {
+    
     const token = jwt.sign({ userId: "user-1", role: Role.USER }, secret);
     const req = { headers: { authorization: `Bearer ${token}` } } as Request;
     const next = vi.fn();
