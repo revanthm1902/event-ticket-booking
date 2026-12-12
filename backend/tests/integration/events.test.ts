@@ -243,5 +243,16 @@ describe("Events API", () => {
 
       expect(res.status).toBe(204);
     });
+
+    it("supports partial search filters by price range alone", async () => {
+      const res = await request(app)
+        .get("/api/events/search")
+        .set("Authorization", `Bearer ${userToken}`)
+        .query({ minPrice: "2000" });
+
+      expect(res.status).toBe(200);
+      expect(res.body).toHaveLength(1);
+      expect(res.body[0].eventCode).toBe("CON-01");
+    });
   });
 });
