@@ -1,6 +1,17 @@
-# EventPass — Event Ticket Booking System
+# EventPass - Event Ticket Booking System
+
+## Live Demo: https://event-pass-bookings.vercel.app/
 
 A full-stack Event Ticket Booking System built using Test-Driven Development (TDD), clean SOLID architecture, PostgreSQL (via Prisma ORM), Express/TypeScript, and React/Tailwind CSS.
+
+## Live Demo
+
+- **Frontend (Vercel):** https://event-pass-bookings.vercel.app
+- **Backend API (Render):** https://event-ticket-booking-h0d7.onrender.com/api/health
+- **Demo Admin:** `admin@eventhub.com` / `Admin@123`
+- **Demo User:** `user@eventhub.com` / `User@123`
+
+*(Note: The backend runs on Render's free tier and may take ~30 seconds to wake up on the first request after inactivity.)*
 
 ## Tech Stack
 
@@ -35,7 +46,7 @@ The backend follows a modular layered architecture adhering to SOLID principles:
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/revanthm1902/event-ticket-booking.git](https://github.com/revanthm1902/event-ticket-booking.git)
+git clone (https://github.com/revanthm1902/event-ticket-booking.git)
 cd event-ticket-booking
 ```
 
@@ -61,9 +72,6 @@ npm run dev
 ```
 The API runs on `http://localhost:5000`.
 
-**Seeded Demo Credentials:**
-- **Admin:** `admin@eventhub.com` / `Admin@123`
-- **User:** `user@eventhub.com` / `User@123`
 
 ### 3. Frontend Setup
 ```bash
